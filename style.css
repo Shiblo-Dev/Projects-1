@@ -1,0 +1,348 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&family=Yeseva+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Yeseva+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lobster&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Yeseva+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lobster&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Yeseva+One&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+.half-width {
+  width: 50%;
+}
+.half-width img {
+  width: 400px;
+  height: auto;
+  float: right;
+}
+.header {
+  display: flex;
+  align-items: center;
+  padding: 50px 120px;
+}
+.top-part {
+  text-align: left;
+}
+.top-part h1 {
+  font-size: 60px;
+  font-family: Yeseva One;
+  border-left: 5px solid #ff5959;
+  padding-left: 10px;
+}
+span {
+  color: #ffad5a;
+}
+.large-size {
+  font-size: 18px;
+  font-family: Poppins;
+  margin: 20px 0px;
+}
+.top-part p {
+  font-family: Poppins;
+  color: #3e3e3e;
+  margin: 30px 0px;
+}
+.small-size {
+  font-size: 16px;
+  font-family: Poppins;
+  margin: 10px 0px;
+}
+
+.btn {
+  text-decoration: none;
+  border: none;
+  background-color: #ff5959;
+  font-size: 16px;
+  padding: 10px 30px;
+  border-radius: 5px;
+  color: #ffffff;
+  font-family: Poppins;
+}
+/* mission section start */
+.big_tittle {
+  text-align: center;
+  font-size: 48px;
+  font-family: Poppins;
+  font-weight: 700;
+  margin-top: 0px;
+  padding-top: 0;
+}
+.mission-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin: 80px 0px;
+  padding: 0 40px;
+  gap: 10px;
+  text-align: center;
+}
+.box1 {
+  width: 350px;
+  height: 400px;
+  background-color: #edf5f6;
+  text-align: left;
+  padding: 30px 30px;
+  border-radius: 5px;
+}
+
+.box-para {
+  font-size: 16px;
+  font-family: Poppins;
+}
+.box2 {
+  width: 350px;
+  height: 400px;
+  background-color: #ffeeee;
+  text-align: left;
+  padding: 30px 30px;
+  border-radius: 5px;
+}
+.box3 {
+  width: 350px;
+  height: 400px;
+  background-color: #fff4d6;
+  text-align: left;
+  padding: 30px 30px;
+  border-radius: 5px;
+  position: relative;
+}
+.box-tittle {
+  text-align: left;
+}
+.box-img {
+  height: 141px;
+  width: 141px;
+}
+.rightside-img {
+  position: absolute;
+  left: 0;
+  top: 0px;
+}
+
+/* develop section start */
+.develop {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px 120px;
+}
+.develop {
+  background-image: url(./images/circle.png);
+  background-repeat: no-repeat;
+  background-position: 40px center;
+  background-size: 160px;
+}
+
+.smalldiv img {
+  height: 300px;
+  width: auto;
+}
+
+.smalldiv {
+  width: 30%;
+}
+
+.bigdiv {
+  width: 70%;
+  text-align: left;
+  margin-left: 100px;
+}
+
+.bigdiv h1 {
+  font-size: 36px;
+  font-family: Poppins;
+  font-weight: 700;
+}
+
+.bigdiv p {
+  font-size: 18px;
+  font-family: Poppins;
+  margin: 10px 0px;
+}
+/* global section start */
+.global {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+  margin: 80px 0px;
+  padding: 0 120px;
+}
+.global-big {
+  margin-right: 180px;
+}
+.global-big h1 {
+  font-size: 36px;
+  font-family: Poppins;
+  font-weight: 700;
+}
+.global-big p {
+  font-size: 18px;
+  font-family: Poppins;
+  margin: 10px 0px;
+}
+/* corona start */
+.big_tittle {
+  margin-bottom: 80px;
+}
+.Corona {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 120px;
+}
+.text-side {
+  text-align: left;
+  margin: 0 0 20px 50px;
+}
+.text-side h1 {
+  font-size: 36px;
+  font-family: Poppins;
+  font-weight: 700;
+}
+.text-side p {
+  font-size: 18px;
+  font-family: Poppins;
+  margin: 10px 0px;
+}
+.img-side {
+  text-align: center;
+  width: 50px;
+}
+
+.img-side img {
+  max-width: 400px;
+  display: block;
+  margin: 0 auto;
+}
+
+.smallpic {
+  width: 60px;
+  height: auto;
+  top: 50px;
+  right: 90px;
+  width: 30px;
+  height: 80px;
+}
+/* footer section start */
+.last-mission {
+  background-color: black;
+  text-align: center;
+}
+
+.last-mission h1 {
+  color: #ffffff;
+  font-family: Lobster;
+  font-size: 36px;
+  padding: 30px 0px;
+}
+
+.last-mission p {
+  color: #d9dbe1;
+  font-family: Manrope;
+  font-size: 14px;
+  padding-bottom: 40px;
+}
+
+.deep-red {
+  color: #ff5959;
+}
+
+/* responsive start */
+@media screen and (max-width: 1024px) {
+  .header {
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .half-width {
+    width: 100%;
+    text-align: center;
+    margin: auto;
+  }
+  .half-width img {
+    margin: 0 auto;
+    float: none;
+
+    width: 400px;
+    height: auto;
+    display: block;
+  }
+  .top-part {
+    margin: 100px auto;
+  }
+  .develop {
+    flex-direction: column;
+    padding: 20px 50px;
+  }
+  .bigdiv {
+    width: 100%;
+    text-align: center;
+    margin: 50px 50px;
+  }
+
+  .smalldiv {
+    width: 100%;
+    margin: 20px auto;
+  }
+  .smalldiv img {
+    display: block;
+    margin: 0 auto;
+    padding: 30px 0px;
+  }
+  .develop {
+    background-image: none;
+  }
+  .global-big {
+    margin: 0px;
+    width: 100%;
+    text-align: center;
+  }
+  .global {
+    flex-direction: column;
+    text-align: center;
+    margin: 0px;
+    padding: 50px 50px;
+  }
+  .Corona {
+    flex-direction: column-reverse;
+    padding: 20px 50px;
+  }
+  .img-side {
+    width: 100%;
+    margin: auto;
+  }
+  .img-side .smallpic {
+    display: none;
+  }
+
+  .last-mission {
+    padding: 20px 50px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .header {
+    padding: 20px 20px;
+  }
+  .half-width img {
+    width: 300px;
+    height: auto;
+  }
+  .top-part h1 {
+    font-size: 40px;
+  }
+  .half-width img {
+    margin: 0 auto;
+    float: none;
+    width: auto;
+    height: 350px;
+    display: block;
+  }
+  .btn {
+    margin: 40px 0px;
+  }
+}
