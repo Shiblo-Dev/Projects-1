@@ -1,1 +1,1 @@
-#Crete projects with raw html and CSS
+Create projects with raw html and CSS
